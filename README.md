@@ -4,18 +4,18 @@
 Клиент можно скачать по данной [ссылке](https://github.com/amnezia-vpn/amnezia-client/releases/).
 После скачивания необходимо добавить сервер:
 
-<img src="Pasted image 20260710143434.png" width="300">
+<img src="img/Pasted image 20260710143434.png" width="300">
 
 - Необходимо вставить ключ, который у вас имеется.
 - Рекомендуется настроить туннелирование для использования российских сервисов.
 
-<img src="photo_2026-07-10_14-39-17.jpg" width="300">
+<img src="img/photo_2026-07-10_14-39-17.jpg" width="300">
 
 - Находим пункт `Раздельное туннелирование`, включаем раздельное туннелирование приложений.
 
 <div style="display: flex; gap: 10px;">
-  <img src="Pasted image 20260710144210.png" width="250">
-  <img src="Pasted image 20260710144257.png" width="250">
+  <img src="img/Pasted image 20260710144210.png" width="250">
+  <img src="img/Pasted image 20260710144257.png" width="250">
 </div>
 
 - Выбираем приложения, для которых будет работать туннелирование.
